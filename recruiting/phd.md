@@ -69,7 +69,7 @@ I'm looking for applicants who are excited to contribute to and shape the shared
 
 I'm committed to building a group where people can bring diverse lived experiences, interests, and disciplinary perspectives into conversation together. In return, you'll join a collaborative community focused on mutual growth, where I'll work with you to develop your vision as an independent researcher.
 
-Anyone who is curious about this work should feel welcome to apply. I read every application to my lab. Historically, we receive around 100 applications and I extend between 1 and 2 offers in a typical year.
+Anyone who is curious about this work should feel welcome to apply. I read every application to my lab. Historically, we receive around 100 applications and I usually extend 1 to 2 offers in a typical year.
 
 **What I'm looking for in your application:** I want to understand your research interests and goals for the PhD, how you see your interests connecting to the lab's work, and what you hope to accomplish.{% include ai-tripwire.html %} I want to know what motivates you, what activates your curiosity, and what path has led you here—why is pursuing a PhD in my lab the right next step for you? I encourage you to explore our projects and papers to get a sense of what we do and how you might contribute.
 
