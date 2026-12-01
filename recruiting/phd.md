@@ -11,6 +11,10 @@ The <span class="dnd">Data & Design</span> Group is a research group in the Depa
 
 I'm recruiting Ph.D. students to join the <span class="dnd">D&D</span> group in Fall 2027 (**applications due December 1, 2026**). This cycle, I'm [especially hoping to find a design-minded student who loves building for the web](#what-am-i-focusing-on-this-cycle).
 
+## Who am I?
+
+I'm an Assistant Professor of Information Science at CU Boulder, with a courtesy appointment in Computer Science, and a Faculty Associate at Harvard's Berkman Klein Center. I did my Ph.D. at MIT in the Visualization Group, where I built accessible visualization systems. My research appears at top human-computer interaction venues like IEEE VIS, ACM CHI, EuroVis, and ASSETS. My work has been recognized by the Paul and Daisy Soros Fellowship for New Americans, an NSF Graduate Research Fellowship, an MIT Morningside Academy for Design Fellowship, and Forbes 30 Under 30 in Science. I'm also a practicing artist, which is part of why design craft matters so much in this group's work. You can find more about me on [my website](https://jonathanzong.com/).
+
 ## Why am I looking for PhD students?
 
 The world needs people who are trained to think deeply about the relationship between technology and society, _and_ are able to put those ideas into practice by creating new technology.
@@ -34,9 +38,9 @@ Example projects:
 
 Example papers:
 
-- [Rich Screen Reader Experiences for Accessible Data Visualization](/publications/rich-screen-reader-vis-experiences/)
-- <span style="margin-left: -0.25em">“</span>[Customization is Key”: Reconfigurable Content Tokens for Accessible Data Visualizations](/publications/customization/)
-- [Umwelt: Accessible Structured Editing of Multi-Modal Data Representations](/publications/umwelt/)
+- [Rich Screen Reader Experiences for Accessible Data Visualization](/publications/rich-screen-reader-vis-experiences/) (EuroVis 2022, Best Paper Honorable Mention)
+- <span style="margin-left: -0.25em">“</span>[Customization is Key”: Reconfigurable Content Tokens for Accessible Data Visualizations](/publications/customization/) (ACM CHI 2024)
+- [Umwelt: Accessible Structured Editing of Multi-Modal Data Representations](/publications/umwelt/) (ACM CHI 2024)
 
 **Data ethics**
 
@@ -44,16 +48,14 @@ We design systems and create conceptual frameworks that help people say “no”
 
 Example papers:
 
-- [Bartleby: Procedural and Substantive Ethics in the Design of Research Ethics Systems](/publications/bartleby/)
-- [Data Refusal from Below: A Framework for Understanding, Evaluating, and Envisioning Refusal as Design](/publications/data-refusal/)
+- [Bartleby: Procedural and Substantive Ethics in the Design of Research Ethics Systems](/publications/bartleby/) (Social Media + Society, 2022)
+- [Data Refusal from Below: A Framework for Understanding, Evaluating, and Envisioning Refusal as Design](/publications/data-refusal/) (ACM Journal on Responsible Computing, 2024)
 
 ## What am I focusing on this cycle?
 
-This cycle, I'm especially hoping to welcome a student who brings design sensibility and web development craft to the group. Our department's current expertise runs deep on qualitative inquiry, and I'm looking to balance it out with people who love making things. We're a small group, so your skills and interests would play an outsized role in shaping the group's direction.
+This cycle, I'm especially hoping to welcome a student who brings design sensibility and web development craft to the group. Our department is known in the field for qualitative and critical scholarship on data and society, and my own training spans copmuter science, design, and science & technology studies. Students who work with me learn both to design and build systems, and understand people and communities through deep qualitative work. This is a rare combination, and our program is a uniquely strong environment to develop these skills.
 
 The direction I'm most excited to pursue with this student is **rethinking the foundations of how accessible web interfaces are built**—so that non-visual interaction becomes a first-class design concern rather than a compliance afterthought. You don't need a background in accessibility to do this work. I care more about how you think as a designer, and your curiosity about how interfaces shape people's experiences. The domain knowledge is something we can build together. Students who fit this direction might come from creative coding, web tooling, design systems, art and design practice, HCI, accessibility, or somewhere I haven't thought to list.
-
-What I do hope for is that you're already comfortable building for the web, so that we can begin from design questions rather than fundamentals.
 
 This is a focus area, not a filter. If your interests connect with the group's broader work in data visualization or data ethics and refusal, or point toward a direction I haven't yet imagined, I would equally love to read your application.
 
@@ -63,19 +65,21 @@ I'm looking for applicants who are excited to contribute to and shape the shared
 
 - are curious about building interdisciplinary skills across engineering, design, social sciences, and the humanities
 - want to help create a welcoming and inclusive research group culture
-- are eager to develop as leaders in our group, the department, and our wider research communities
+- want to grow, through the quality of their work, into leaders in our group, the department, and our wider research communities
 
 I'm committed to building a group where people can bring diverse lived experiences, interests, and disciplinary perspectives into conversation together. In return, you'll join a collaborative community focused on mutual growth, where I'll work with you to develop your vision as an independent researcher.
+
+Anyone who is curious about this work should feel welcome to apply. I read every application to my lab. Historically, we receive around 100 applications and I extend between 0 and 2 offers in a typical year.
 
 **What I'm looking for in your application:** I want to understand your research interests and goals for the PhD, how you see your interests connecting to the lab's work, and what you hope to accomplish.{% include ai-tripwire.html %} I want to know what motivates you, what activates your curiosity, and what path has led you here—why is pursuing a PhD in my lab the right next step for you? I encourage you to explore our projects and papers to get a sense of what we do and how you might contribute.
 
 **A note on writing your statement:** Please resist the urge to write what you think I want to hear. I understand the impulse—applying to PhD programs can sometimes feel like a guessing game, which is why I wrote this post. But statements written this way are easy to recognize, and they work against you. The application is how we both figure out whether working together would actually serve your goals. If you mirror my interests back at me instead of telling me yours, I can't assess fit properly. The strongest statements I read are the ones where applicants show me the trajectory they are on that makes connections to the group obvious.
 
-As you think about working with me, I also encourage you to consider other [faculty in Information Science](https://www.colorado.edu/cmci/people/information-science) who you might have common interests with, who might be potential future mentors, collaborators, or committee members.
+As you think about working with me, I also encourage you to read the work of other [faculty in Information Science](https://www.colorado.edu/cmci/people/information-science). Their scholarship is a large part of what makes this a strong place to do the research described above, and they are your likely mentors, collaborators, and committee members.
 
 ## What can a new student expect to work on?
 
-As a new Ph.D. student joining the group, you'll work with me to identify a project that builds on the group's existing work in accessibility or data ethics. Working with you on an initial project where I have more upfront involvement in scoping the project is a way for me to scaffold your learning experience as a junior researcher. As you progress in your Ph.D., I expect that we will work together to develop projects that closely reflect your goals and interests and advance your growth as an independent researcher.
+As a new Ph.D. student joining the group, you'll start on a project that I scope, building on the group's existing work in accessibility or data ethics. Starting this way lets you learn how the group does research while contributing to our shared research trajector. You take on more independence as you demonstrate readiness, and over time I expect that we will develop projects that closely reflect your goals and interests and advance your growth as an independent researcher.
 
 ## How are students funded?
 
@@ -92,6 +96,8 @@ If you're eligible for the [NSF Graduate Research Fellowship Program (GRFP)](htt
 The goal of a Ph.D. is to launch your career as a researcher (whether in academia, industry, civil service, or otherwise). In that process, an advisor plays many roles at different times: collaborator, thought partner, coach, advocate, and more. At a baseline, I believe successful advising relationships require trust, proactive communication, and clear expectation setting from both parties.
 
 Acknowledging that people enter grad school with different goals and experiences, I see my job as figuring out how I can best help you succeed. Sometimes this will mean challenging you to stretch your capabilities so you can grow; other times, it will mean getting out of the way so you can fully exercise your agency.
+
+**What I expect from you:** I hold our work to the standard of the best venues in our field, and I give direct, detailed feedback to support both learning and outcomes. I expect you to take ownership of your projects, follow through on your commitments, and actively engage with the lab and department community.
 
 ## How does one apply?
 
