@@ -1,0 +1,57 @@
+{%- comment -%}
+  Link-preview and search metadata (Open Graph, Twitter cards, description,
+  canonical URL). Replaces jekyll-seo-tag, whose JSON-LD block carried
+  HTML-escaped strings ("Data &amp; Design") that unfurlers read literally.
+
+  Strings go through escape_once rather than escape: markdownify already turns
+  "&" into "&amp;", and escape_once leaves existing entities alone, so nothing
+  is escaped twice.
+{%- endcomment -%}
+
+{%- if page.title -%}
+  {%- assign meta_title = page.title | strip_html | normalize_whitespace | escape_once -%}
+{%- else -%}
+  {%- assign meta_title = site.title | escape_once -%}
+{%- endif -%}
+
+{%- assign meta_description = page.description | default: page.excerpt | default: site.description -%}
+{%- assign meta_description = meta_description | markdownify | strip_html | normalize_whitespace | truncatewords: 60 | escape_once -%}
+
+{%- comment -%}
+  Preview image: an explicit `image:` in front matter wins; otherwise a page
+  whose slug matches a file in /imgs/projects/ uses it (projects, and the pubs
+  that share their slug); otherwise the site card.
+{%- endcomment -%}
+{%- assign meta_image = page.image -%}
+{%- unless meta_image -%}
+  {%- if page.slug -%}
+    {%- assign project_image_path = '/imgs/projects/' | append: page.slug | append: '.png' -%}
+    {%- assign project_image = site.static_files | where: 'path', project_image_path | first -%}
+    {%- if project_image -%}{%- assign meta_image = project_image_path -%}{%- endif -%}
+  {%- endif -%}
+{%- endunless -%}
+{%- assign meta_image = meta_image | default: '/imgs/card.png' | absolute_url -%}
+
+{%- assign meta_url = page.url | absolute_url | replace: 'index.html', '' -%}
+
+{%- if page.collection == 'posts' or page.collection == 'pubs' or page.collection == 'talks' -%}
+  {%- assign meta_type = 'article' -%}
+{%- else -%}
+  {%- assign meta_type = 'website' -%}
+{%- endif %}
+<meta name="description" content="{{ meta_description }}" />
+<link rel="canonical" href="{{ meta_url }}" />
+<meta property="og:site_name" content="{{ site.title | escape_once }}" />
+<meta property="og:title" content="{{ meta_title }}" />
+<meta property="og:description" content="{{ meta_description }}" />
+<meta property="og:url" content="{{ meta_url }}" />
+<meta property="og:image" content="{{ meta_image }}" />
+<meta property="og:type" content="{{ meta_type }}" />
+{%- if meta_type == 'article' %}
+<meta property="article:published_time" content="{{ page.date | date_to_xmlschema }}" />
+{%- endif %}
+<meta name="twitter:card" content="{{ site.twitter.card | default: 'summary' }}" />
+<meta name="twitter:site" content="@{{ site.twitter.username }}" />
+<meta name="twitter:title" content="{{ meta_title }}" />
+<meta name="twitter:description" content="{{ meta_description }}" />
+<meta name="twitter:image" content="{{ meta_image }}" />

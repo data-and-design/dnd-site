@@ -7,16 +7,9 @@
 <link rel="shortcut icon" href="/favicon.ico" />
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
 
-{% seo title=false %}
+{% include meta.html %}
 
 <title>{% if page.title %}{{page.title | strip_html}} | {{site.title}}{% else %}{{site.title}}{% endif %}</title>
-
-{% unless page.image %}
-  {% if page.slug %}
-    <meta property="og:image" content="{{site.url}}/imgs/projects/{{page.slug}}.png" />
-    <meta property="twitter:image" content="{{site.url}}/imgs/projects/{{page.slug}}.png" />
-  {% endif %}
-{% endunless %}
 
 <script data-goatcounter="https://data-and-design.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>

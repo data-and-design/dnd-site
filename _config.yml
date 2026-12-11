@@ -60,16 +60,12 @@ defaults:
       type: talks
     values:
       layout: talk
-  - scope:
-      path: ''
-    values:
-      image: /imgs/card.png
 
 # Build settings
 sass:
   style: compressed
 plugins:
-  - jekyll-seo-tag
+  - jekyll-feed
 
 # Dates are used to sort publications, and we will likely upload
 # publications before their conferences occur.
