@@ -89,3 +89,10 @@ dhajas:
   collaborator: true
   external: true
   url: https://www.disabilityinnovation.com/who-we-are/our-team/daniel-hajas
+
+antoniak:
+  name: Maria Antoniak
+  affiliation: CU Boulder (CS)
+  collaborator: true
+  external: true
+  url: https://maria-antoniak.github.io/
