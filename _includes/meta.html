@@ -14,7 +14,18 @@
   {%- assign meta_title = site.title | escape_once -%}
 {%- endif -%}
 
-{%- assign meta_description = page.description | default: page.excerpt | default: site.description -%}
+{%- comment -%}
+  Description: front matter `description:`, else the excerpt (first block of
+  the body). Most pubs open with an "Abstract" heading, which makes the
+  excerpt just that heading; in that case use the first paragraph instead.
+{%- endcomment -%}
+{%- assign meta_excerpt = page.excerpt | strip -%}
+{%- assign meta_excerpt_start = meta_excerpt | slice: 0, 2 -%}
+{%- if meta_excerpt_start == '<h' and page.content contains '<p>' -%}
+  {%- assign meta_paragraphs = page.content | split: '<p>' -%}
+  {%- assign meta_excerpt = meta_paragraphs[1] | split: '</p>' | first -%}
+{%- endif -%}
+{%- assign meta_description = page.description | default: meta_excerpt | default: site.description -%}
 {%- assign meta_description = meta_description | markdownify | strip_html | normalize_whitespace | truncatewords: 60 | escape_once -%}
 
 {%- comment -%}
