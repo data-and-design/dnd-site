@@ -11,8 +11,6 @@ The <span class="dnd">Data & Design</span> Group is a research group in the Depa
 
 I'm recruiting Ph.D. students to join the <span class="dnd">D&D</span> group in Fall 2027 (**applications due December 1, 2026**). This cycle, I'm [especially hoping to find a design-minded student who loves building for the web](#what-am-i-focusing-on-this-cycle).
 
-**Jump to:** [Research](#what-kind-of-work-does-the-dd-group-do) · [Recruiting priorities](#what-am-i-focusing-on-this-cycle) · [Applicant fit](#what-kind-of-applicants-am-i-looking-for) · [Research training & advising](#how-will-your-research-develop-during-the-phd) · [Funding](#how-are-students-funded) · [How to apply](#how-does-one-apply)
-
 ## What is the <span class="dnd">Data & Design</span> Group's mission?
 
 The world needs people who are trained to think deeply about the relationship between technology and society, *and* are able to put those ideas into practice by creating new technology.
