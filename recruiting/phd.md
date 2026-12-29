@@ -21,8 +21,6 @@ The world needs people who are trained to think deeply about the relationship be
 
 At the <span class="dnd">Data & Design</span> Group, our research focuses on designing and understanding interactive systems, in order to shift what relationships between technology and society people think are possible. We're creating a collaborative and inclusive space where we can pursue ambitious research together, and where students can grow into interdisciplinary researchers with their own perspectives on how technology can better serve society.
 
-At the <span class="dnd">Data & Design</span> Group, we are creating a collaborative and inclusive space for people to grow into interdisciplinary researchers that are equipped to respond to society's needs.
-
 ## What kind of work does the <span class="dnd">D&D</span> Group do?
 
 We're interested in work that can both contribute new ideas to scientific communities, and also make a practical difference in people's everyday lives.
