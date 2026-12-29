@@ -69,7 +69,7 @@ I'm looking for applicants who are excited to contribute to and shape the shared
 - enjoy questioning their own assumptions and engaging seriously with perspectives different from their own
 - want to help create a welcoming and intellectually engaged research group culture
 
-I'm particularly interested in what people choose to pursue when no one is telling them what to do. This might be a self-directed research project, a piece of software you wanted to exist, a creative practice, or an intellectual interest you've cultivated over time. I also love hearing about people's interests outside computing. My own artistic practice informs how I think as a researcher, and I value the ways that different intellectual and creative traditions can help us see problems differently.
+I'm particularly interested in what people choose to pursue when no one is telling them what to do. This might be a self-directed project, a creative practice, or an intellectual interest you've cultivated over time. I also love hearing about people's interests outside computing. My own artistic practice informs how I think as a researcher, and I value the ways that different intellectual and creative traditions can help us see problems differently.
 
 I don't expect you to arrive with all the skills you'll need or a fully formed research agenda. I'm committed to building a group where people can bring diverse lived experiences, interests, and disciplinary perspectives into conversation together, and where we challenge and support one another in doing our best work.
 
