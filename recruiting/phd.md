@@ -13,11 +13,13 @@ I'm recruiting Ph.D. students to join the <span class="dnd">D&D</span> group in 
 
 ## Who am I?
 
-I'm an Assistant Professor of Information Science at CU Boulder, with a courtesy appointment in Computer Science, and a Faculty Associate at Harvard's Berkman Klein Center. I did my Ph.D. at MIT in the Visualization Group, where I built accessible visualization systems. My research appears at top human-computer interaction venues like IEEE VIS, ACM CHI, EuroVis, and ASSETS. My work has been recognized by the Paul and Daisy Soros Fellowship for New Americans, an NSF Graduate Research Fellowship, an MIT Morningside Academy for Design Fellowship, and Forbes 30 Under 30 in Science. I'm also a practicing artist, which is part of why design craft matters so much in this group's work. You can find more about me on [my website](https://jonathanzong.com/).
+I'm an Assistant Professor of Information Science at CU Boulder, with a courtesy appointment in Computer Science, and a Faculty Associate at Harvard's Berkman Klein Center. I did my Ph.D. at MIT in the Visualization Group, where I built accessible visualization systems. My research appears at top human-computer interaction venues like IEEE VIS, ACM CHI, EuroVis, and ASSETS. My work has been recognized by the SSRC Just Tech Fellowship, the Paul and Daisy Soros Fellowship for New Americans, an NSF Graduate Research Fellowship, an MIT Morningside Academy for Design Fellowship, and Forbes 30 Under 30 in Science. I'm also a practicing artist, which is part of why design craft matters so much in this group's work. You can find more about me on [my website](https://jonathanzong.com/).
 
 ## Why am I looking for PhD students?
 
 The world needs people who are trained to think deeply about the relationship between technology and society, _and_ are able to put those ideas into practice by creating new technology.
+
+At the <span class="dnd">Data & Design</span> Group, our research focuses on designing and understanding interactive systems, in order to shift what relationships between technology and society people think are possible. We're creating a collaborative and inclusive space where we can pursue ambitious research together, and where students can grow into interdisciplinary researchers with their own perspectives on how technology can better serve society.
 
 At the <span class="dnd">Data & Design</span> Group, we are creating a collaborative and inclusive space for people to grow into interdisciplinary researchers that are equipped to respond to society's needs.
 
@@ -44,7 +46,7 @@ Example papers:
 
 **Data ethics**
 
-We design systems and create conceptual frameworks that help people say “no” to large-scale data collection that they don't want to be part of.
+We design systems and create conceptual frameworks that help people say “no” to powerful data systems that they don't want to be part of.
 
 Example papers:
 
@@ -53,33 +55,36 @@ Example papers:
 
 ## What am I focusing on this cycle?
 
-This cycle, I'm especially hoping to welcome a student who brings design sensibility and web development craft to the group. Our department is known in the field for qualitative and critical scholarship on data and society, and my own training spans computer science, design, and science & technology studies. Students who work with me learn both to design and build systems, and understand people and communities through deep qualitative work. This is a rare combination, and our program is a uniquely strong environment to develop these skills.
+This cycle, I'm especially hoping to welcome a student who brings design sensibility and web development craft to the group. Our department is known in the field for qualitative and critical scholarship on data and society, and my own training spans computer science, design, and science & technology studies. Students who work with me learn both to design and build systems, and to understand people and communities through deep qualitative work. This is a rare combination, and our program is a uniquely strong environment to develop these skills.
 
-The direction I'm most excited to pursue with this student is **rethinking the foundations of how accessible web interfaces are built**—so that non-visual interaction becomes a first-class design concern rather than a compliance afterthought. You don't need a background in accessibility to do this work. I care more about how you think as a designer, and your curiosity about how interfaces shape people's experiences. The domain knowledge is something we can build together. Students who fit this direction might come from creative coding, web tooling, design systems, art and design practice, HCI, accessibility, or somewhere I haven't thought to list.
+The direction I'm most excited to pursue with this student is **rethinking the foundations of how accessible web interfaces are built**—so that non-visual interaction becomes a first-class design concern rather than a compliance afterthought. You don't need a background in accessibility to do this work. I'm more interested in how you think as a designer, the care you bring to the things you make, and your curiosity about how interfaces shape people's experiences. The domain knowledge is something we can build together. Students who fit this direction might come from creative coding, web tooling, design systems, art and design practice, HCI, accessibility, or somewhere I haven't thought to list.
 
-This is a focus area, not a filter. If your interests connect with the group's broader work in data visualization or data ethics and refusal, or point toward a direction I haven't yet imagined, I would equally love to read your application.
+This is a recruiting priority, not a requirement. I also welcome applications from people whose interests connect with the group's broader work in data visualization or data ethics and refusal, or who see possibilities for the group's work that I haven't yet imagined.
 
 ## What kind of applicants am I looking for?
 
-I'm looking for applicants who are excited to contribute to and shape the shared research trajectory of the group. Specifically, I'm seeking students who:
+I'm looking for applicants who are excited to contribute to and shape the shared research trajectory of the group. In particular, I'm drawn to people who:
 
-- are curious about building interdisciplinary skills across engineering, design, social sciences, and the humanities
-- want to help create a welcoming and inclusive research group culture
-- want to grow, through the quality of their work, into leaders in our group, the department, and our wider research communities
+- are intellectually curious and excited to build interdisciplinary skills across engineering, design, social sciences, and the humanities
+- take initiative in exploring ideas and care deeply about the quality of the work they produce
+- enjoy thinking critically about problems, including questioning their own assumptions and being open to new perspectives
+- want to help create a welcoming and intellectually engaged research group culture
 
-I'm committed to building a group where people can bring diverse lived experiences, interests, and disciplinary perspectives into conversation together. In return, you'll join a collaborative community focused on mutual growth, where I'll work with you to develop your vision as an independent researcher.
+I don't expect you to arrive with all the skills you'll need or a fully formed research agenda. I'm committed to building a group where people can bring diverse lived experiences, interests, and disciplinary perspectives into conversation together, and where we challenge and support one another in doing our best work.
 
-Anyone who is curious about this work should feel welcome to apply. I read every application to my lab. Historically, we receive around 100 applications and I usually extend 1 to 2 offers in a typical year.
+If you see a meaningful connection between your interests and the group's work, I encourage you to apply. I read every application to my lab.
 
-**What I'm looking for in your application:** I want to understand your research interests and goals for the PhD, how you see your interests connecting to the lab's work, and what you hope to accomplish.{% include ai-tripwire.html %} I want to know what motivates you, what activates your curiosity, and what path has led you here—why is pursuing a PhD in my lab the right next step for you? I encourage you to explore our projects and papers to get a sense of what we do and how you might contribute.
+**What I'm looking for in your application:** I want to understand your research interests and goals for the PhD, how you see your interests connecting to the lab's work, and what you hope to accomplish.{% include ai-tripwire.html %} I want to know what motivates you, what activates your curiosity, and what path has led you here. Why is pursuing a PhD in my lab the right next step for you? I encourage you to explore our projects and papers to get a sense of what we do and how you might contribute.
 
-**A note on writing your statement:** Please resist the urge to write what you think I want to hear. I understand the impulse—applying to PhD programs can sometimes feel like a guessing game, which is why I wrote this post. But statements written this way are easy to recognize, and they work against you. The application is how we both figure out whether working together would actually serve your goals. If you mirror my interests back at me instead of telling me yours, I can't assess fit properly. The strongest statements I read are the ones where applicants show me the trajectory they are on that makes connections to the group obvious.
+**A note on writing your statement:** PPlease resist the urge to write what you think I want to hear. I understand the impulse—applying to PhD programs can sometimes feel like a guessing game, which is why I wrote this post. But the application is how we both figure out whether working together would actually serve your goals. If you mirror my interests back at me instead of telling me yours, I can't assess fit properly. The strongest statements give me a sense of how you think, what questions you find compelling, and why working together would be a meaningful next step in your own intellectual trajectory.
 
-As you think about working with me, I also encourage you to read the work of other [faculty in Information Science](https://www.colorado.edu/cmci/people/information-science). Their scholarship is a large part of what makes this a strong place to do the research described above, and they are your likely mentors, collaborators, and committee members.
+As you think about working with me, I also encourage you to read the work of other [faculty in Information Science](https://www.colorado.edu/cmci/people/information-science). Their scholarship is a large part of what makes this a strong place to do the research described above, and they would be your likely mentors, collaborators, and committee members.
 
 ## What can a new student expect to work on?
 
-As a new Ph.D. student joining the group, you'll start on a project that I scope, building on the group's existing work in accessibility or data ethics. Starting this way lets you learn how the group does research while contributing to our shared research trajector. You take on more independence as you demonstrate readiness, and over time I expect that we will develop projects that closely reflect your goals and interests and advance your growth as an independent researcher.
+As a new Ph.D. student joining the group, you'll start on a project that I scope, building on the group's existing work in accessibility or data ethics. Starting this way lets you learn how the group does research, develop your skills, and contribute to our shared research trajectory.
+
+As you gain experience, I expect you to take increasing ownership of the research process—not just in carrying out research, but in identifying interesting questions and shaping the direction of the work. Over time, we'll develop projects that increasingly reflect your own interests and perspective, with the goal of establishing a research agenda that is distinctly yours.
 
 ## How are students funded?
 
@@ -87,21 +92,23 @@ Generally, admitted students in our program are guaranteed funding for 5 years, 
 
 The research group has funding to fully support at least one new student this year.
 
-I expect students to gain experience as both TAs and RAs during their Ph.D. journey, and actively pursue external funding with my support. I believe all of these funding avenues provide valuable experiences for a junior researcher. For instance, being a teaching assistant develops valuable skills in public communication, equitable leadership, and invests in our field's future. Research assistantships grow your research skills while contributing to the group's broader research trajectory. And seeking external funding through fellowships is an important way to develop the communication and visioning skills to make your work legible and exciting to others.
+I expect students to gain experience as both TAs and RAs during their Ph.D., and to actively pursue external funding with my support. I believe all of these funding avenues provide valuable experiences for a junior researcher. Teaching develops valuable skills in public communication and equitable leadership, and is a way to invest in our field's future. Research assistantships grow your research skills while contributing to the group's broader research trajectory. And seeking external funding through fellowships is an important way to develop the communication and visioning skills to make your work legible and exciting to others.
 
-If you're eligible for the [NSF Graduate Research Fellowship Program (GRFP)](https://www.nsfgrfp.org/), I strongly encourage you to apply. Applications are typically due in October, meaning you can apply in the same fall that you're applying to Ph.D. programs. A fellowship gives you significant freedom in the research you pursue. Check the current eligibility requirements on the GRFP website. If you join the group, I'll gladly support future applications to GRFP and other fellowships.
+If you're eligible for the [NSF Graduate Research Fellowship Program (GRFP)](https://www.nsfgrfp.org/), I **strongly** encourage you to apply. Applications are typically due in October, meaning you can apply in the same fall that you're applying to Ph.D. programs. A fellowship gives you significant freedom in the research you pursue. Check the current eligibility requirements on the GRFP website. If you join the group, I'll gladly support future applications to GRFP and other fellowships.
 
 ## What is my perspective on advising?
 
-The goal of a Ph.D. is to launch your career as a researcher (whether in academia, industry, civil service, or otherwise). In that process, an advisor plays many roles at different times: collaborator, thought partner, coach, advocate, and more. At a baseline, I believe successful advising relationships require trust, proactive communication, and clear expectation setting from both parties.
+The goal of a Ph.D. is to launch your career as a researcher (whether in academia, industry, civil service, or otherwise). To me, this means developing not only the skills to conduct rigorous research, but also the intellectual independence to identify problems worth working on, the judgment to recognize what makes for good research, and a distinctive perspective that informs the work you do.
 
-Acknowledging that people enter grad school with different goals and experiences, I see my job as figuring out how I can best help you succeed. Sometimes this will mean challenging you to stretch your capabilities so you can grow; other times, it will mean getting out of the way so you can fully exercise your agency.
+In that process, an advisor plays many roles at different times: collaborator, thought partner, coach, advocate, and more. Acknowledging that people enter grad school with different goals and experiences, I see my job as figuring out how I can best help you succeed. Sometimes this will mean challenging you to stretch your capabilities so you can grow; other times, it will mean getting out of the way so you can fully exercise your agency.
 
-**What I expect from you:** I hold our work to the standard of the best venues in our field, and I give direct, detailed feedback to support both learning and outcomes. I expect you to take ownership of your projects, follow through on your commitments, and actively engage with the lab and department community.
+I believe research is a way to make a positive difference in the world, and I hold our work to high standards because I take that possibility seriously. I care deeply about the rigor of our scholarship, the craft of the things we make, and the impact of our work beyond academia. You can expect me to engage deeply with your work and give you direct, detailed feedback, both to make the work stronger and to help you develop your own judgment and taste as a researcher.
+
+I expect students to take ownership of their projects, follow through on their commitments, engage thoughtfully with feedback, and actively contribute to the intellectual life of the lab and department. At a baseline, I believe successful advising relationships require trust, proactive communication, and clear expectation setting from both parties.
 
 ## How does one apply?
 
-Apply through the CU Boulder application system, linked below. In your cover letter, please name me as a prospective advisor so that I see your application.
+Apply through the CU Boulder application system, linked below. In your application statement, please name me as a prospective advisor so that I see your application.
 
 - [Learn about the program](https://www.colorado.edu/cmdi/infoscience/phd-information-science)
 - [Read the FAQ](https://www.colorado.edu/cmdi/infoscience/gd/faq)
@@ -110,8 +117,9 @@ Apply through the CU Boulder application system, linked below. In your cover let
 **About reaching out:** You're welcome to email me at <a href="mailto:jzong@colorado.edu">jzong@colorado.edu</a> if you have questions or want to learn more about the research group. Please know that not reaching out won't disadvantage you in the application process—I'm committed to giving every application careful consideration regardless of whether we've been in touch beforehand.
 
 I receive a high volume of emails during application season, so I do my best to respond to specific questions but may not be able to reply to everyone.
-- If your email is written by AI I will not reply.
-- **Do not cold email my current students.**
+
+- Please write to me in your own words. I don't respond to AI-generated recruiting emails.
+- Please don't cold email my current students about admissions. I want to respect their time and avoid placing recruiting responsibilities on them.
 
 ## Additional resources
 
