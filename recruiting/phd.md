@@ -65,10 +65,13 @@ This is a recruiting priority, not a requirement. I also welcome applications fr
 
 I'm looking for applicants who are excited to contribute to and shape the shared research trajectory of the group. In particular, I'm drawn to people who:
 
-- are intellectually curious and excited to build interdisciplinary skills across engineering, design, social sciences, and the humanities
-- take initiative in exploring ideas and care deeply about the quality of the work they produce
-- enjoy thinking critically about problems, including questioning their own assumptions and being open to new perspectives
+- take initiative in pursuing questions, ideas, and creative projects of their own
+- care deeply about the quality and craft of the work they produce
+- have broad intellectual interests and are excited to make connections across engineering, design, social sciences, and the humanities
+- enjoy questioning their own assumptions and engaging seriously with perspectives different from their own
 - want to help create a welcoming and intellectually engaged research group culture
+
+I'm particularly interested in what people choose to pursue when no one is telling them what to do. This might be a self-directed research project, a piece of software you wanted to exist, a creative practice, or an intellectual interest you've cultivated over time. I also love hearing about people's interests outside computing. My own artistic practice informs how I think as a researcher, and I value the ways that different intellectual and creative traditions can help us see problems differently.
 
 I don't expect you to arrive with all the skills you'll need or a fully formed research agenda. I'm committed to building a group where people can bring diverse lived experiences, interests, and disciplinary perspectives into conversation together, and where we challenge and support one another in doing our best work.
 
