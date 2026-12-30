@@ -63,7 +63,9 @@ This is a recruiting priority, not a requirement. I also welcome applications fr
 
 ## What kind of applicants am I looking for?
 
-I'm looking for applicants who are excited to contribute to and shape the shared research trajectory of the group. In particular, I'm drawn to people who:
+Above all, I'm looking for applicants whose intellectual interests and goals make working together a compelling prospect for both of us. I want to work with students who see the group as a particularly good place to grow as researchers and who are excited to contribute to and shape our shared research trajectory.
+
+In thinking about someone's potential to grow as a researcher, I'm particularly drawn to people who:
 
 - take initiative in pursuing questions, ideas, and creative projects of their own
 - care deeply about the quality and craft of the work they produce
@@ -71,7 +73,7 @@ I'm looking for applicants who are excited to contribute to and shape the shared
 - enjoy questioning their own assumptions and engaging seriously with perspectives different from their own
 - want to help create a welcoming and intellectually engaged research group culture
 
-I'm particularly interested in what people choose to pursue when no one is telling them what to do. This might be a self-directed project, a creative practice, or an intellectual interest you've cultivated over time. I also love hearing about people's interests outside computing. My own artistic practice informs how I think as a researcher, and I value the ways that different intellectual and creative traditions can help us see problems differently.
+I'm particularly interested in what people choose to pursue when no one is telling them what to do. This might be a self-directed project, a creative practice, or an intellectual interest you've cultivated over time. These pursuits can tell me a lot about your initiative, what you find interesting or worth making, and how you're developing your own judgment and taste. I also like hearing about people's interests outside of computing. My own artistic practice informs how I think as a researcher, and I value the ways that different intellectual and creative traditions can help us see problems differently.
 
 I don't expect you to arrive with all the skills you'll need or a fully formed research agenda. I'm committed to building a group where people can bring diverse lived experiences, interests, and disciplinary perspectives into conversation together, and where we challenge and support one another in doing our best work.
 
@@ -113,7 +115,7 @@ Apply through the CU Boulder application system, linked below. In your applicati
 
 ### What I'm looking for in your application
 
-I want to understand your research interests and goals for the PhD, how you see your interests connecting to the lab's work, and what you hope to accomplish.{% include ai-tripwire.html %} I want to know what motivates you, what activates your curiosity, and what path has led you here. Why is pursuing a PhD in my lab the right next step for you? I encourage you to explore our projects and papers to get a sense of what we do and how you might contribute.
+The most important thing I want to understand from your application is why pursuing a PhD in my lab is the right next step for you.{% include ai-tripwire.html %} What motivates your research interests, what do you hope to accomplish through a PhD, and why are we particularly well suited to work together? I encourage you to explore our projects and papers and think about both what you could contribute to the group's work and what working with me would enable you to do. In deciding what to share about your past experiences and interests, focus on what helps me understand your motivations, your potential as a researcher, and your reasons for wanting to work together.
 
 As you think about working with me, I also encourage you to read about other [faculty in Information Science](https://www.colorado.edu/cmci/people/information-science). Their scholarship is a large part of what makes this a strong place to do this kind of research, and they would be your likely mentors, collaborators, and committee members.
 
